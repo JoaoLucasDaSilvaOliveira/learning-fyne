@@ -1,0 +1,6 @@
+.env
+dist/
+*.exe
+
+#specific file
+relatorio-fyne-v2.8.0.md
