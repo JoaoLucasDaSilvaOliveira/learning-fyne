@@ -1,7 +1,7 @@
 package main
 
 import (
-	bundle "fyne/games/dice/assets"
+	bundle "github.com/JoaoLucasDaSilvaOliveira/learning-fyne/games/dice/assets"
 	"image/color"
 	"math/rand/v2"
 	"strconv"

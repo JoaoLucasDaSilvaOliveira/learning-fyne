@@ -2,7 +2,7 @@ package main
 
 import (
 	"encoding/json"
-	"fyne/classes/utils"
+	"github.com/JoaoLucasDaSilvaOliveira/learning-fyne/classes/utils"
 	"net/http"
 
 	"fyne.io/fyne/v2"
@@ -31,12 +31,12 @@ func main() {
 
 func GetPokemonSprite(namePokemon string) fyne.URI {
 	url := "https://pokeapi.co/api/v2/pokemon/" + namePokemon
-	
+
 	reponse, err := http.Get(url)
 	if err != nil {
 		return nil
 	}
-	
+
 	defer reponse.Body.Close()
 
 	//struct made just to store the desired data
@@ -47,7 +47,7 @@ func GetPokemonSprite(namePokemon string) fyne.URI {
 	}
 
 	data := new(desiredData)
-	
+
 	if err := json.NewDecoder(reponse.Body).Decode(data); err != nil {
 		return nil
 	}

@@ -1,4 +1,4 @@
-module fyne
+module github.com/JoaoLucasDaSilvaOliveira/learning-fyne
 
 go 1.24.6
 

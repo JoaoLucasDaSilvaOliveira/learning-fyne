@@ -1,7 +1,7 @@
 package main
 
 import (
-	"fyne/classes/utils"
+	"github.com/JoaoLucasDaSilvaOliveira/learning-fyne/classes/utils"
 	"image/color"
 
 	"fyne.io/fyne/v2/app"

@@ -2,7 +2,7 @@ package main
 
 import (
 	"fmt"
-	"fyne/classes/utils"
+	"github.com/JoaoLucasDaSilvaOliveira/learning-fyne/classes/utils"
 
 	"fyne.io/fyne/v2/app"
 	"fyne.io/fyne/v2/widget"
@@ -14,10 +14,10 @@ func main() {
 
 	w := utils.NewWindowWithSize(a, "Login")
 
-	button := widget.NewButton("Somenthig", func () {
+	button := widget.NewButton("Somenthig", func() {
 		fmt.Println("Tapped")
 	})
-	
+
 	w.SetContent(button)
 
 	w.ShowAndRun()

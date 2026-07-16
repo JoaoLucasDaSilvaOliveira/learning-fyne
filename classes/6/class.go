@@ -1,7 +1,7 @@
 package main
 
 import (
-	"fyne/classes/utils"
+	"github.com/JoaoLucasDaSilvaOliveira/learning-fyne/classes/utils"
 	"net/url"
 
 	"fyne.io/fyne/v2/app"
@@ -19,7 +19,7 @@ func main() {
 
 	//hyperlink widget
 	hyperlink := widget.NewHyperlink("Visit google", url)
-	
+
 	w.SetContent(hyperlink)
 
 	w.ShowAndRun()

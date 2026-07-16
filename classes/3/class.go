@@ -1,7 +1,7 @@
 package main
 
 import (
-	"fyne/classes/utils"
+	"github.com/JoaoLucasDaSilvaOliveira/learning-fyne/classes/utils"
 
 	"fyne.io/fyne/v2/app"
 	"fyne.io/fyne/v2/widget"
@@ -14,7 +14,7 @@ func main() {
 	w := utils.NewWindowWithSize(a, "Login")
 
 	label := widget.NewLabel("Text")
-	
+
 	w.SetContent(label)
 
 	w.ShowAndRun()
